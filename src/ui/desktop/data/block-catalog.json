@@ -1,0 +1,754 @@
+[
+  {
+    "type": "tool-type-1",
+    "name": "custom_function",
+    "description": "A custom function",
+    "category": "blocks",
+    "docsLink": "",
+    "bgColor": "rgba(15,23,42,0.9)"
+  },
+  {
+    "type": "agent",
+    "name": "Agent",
+    "description": "Build an agent",
+    "category": "blocks",
+    "docsLink": "https://docs.sim.ai/blocks/agent",
+    "bgColor": "var(--brand-primary-hex)"
+  },
+  {
+    "type": "airtable",
+    "name": "Airtable",
+    "description": "Read, create, and update Airtable",
+    "category": "tools",
+    "docsLink": "https://docs.sim.ai/tools/airtable",
+    "bgColor": "#E0E0E0"
+  },
+  {
+    "type": "api",
+    "name": "API",
+    "description": "Use any API",
+    "category": "blocks",
+    "docsLink": "https://docs.sim.ai/blocks/api",
+    "bgColor": "#2F55FF"
+  },
+  {
+    "type": "api_trigger",
+    "name": "API",
+    "description": "Expose as HTTP API endpoint",
+    "category": "triggers",
+    "docsLink": "",
+    "bgColor": "#2F55FF"
+  },
+  {
+    "type": "arxiv",
+    "name": "ArXiv",
+    "description": "Search and retrieve academic papers from ArXiv",
+    "category": "tools",
+    "docsLink": "https://docs.sim.ai/tools/arxiv",
+    "bgColor": "#E0E0E0"
+  },
+  {
+    "type": "browser_use",
+    "name": "Browser Use",
+    "description": "Run browser automation tasks",
+    "category": "tools",
+    "docsLink": "https://docs.sim.ai/tools/browser_use",
+    "bgColor": "#E0E0E0"
+  },
+  {
+    "type": "chat_trigger",
+    "name": "Chat",
+    "description": "Start workflow from a chat deployment",
+    "category": "triggers",
+    "docsLink": "",
+    "bgColor": "#6F3DFA"
+  },
+  {
+    "type": "clay",
+    "name": "Clay",
+    "description": "Populate Clay workbook",
+    "category": "tools",
+    "docsLink": "https://docs.sim.ai/tools/clay",
+    "bgColor": "#E0E0E0"
+  },
+  {
+    "type": "condition",
+    "name": "Condition",
+    "description": "Add a condition",
+    "category": "blocks",
+    "docsLink": "https://docs.sim.ai/blocks/condition",
+    "bgColor": "#FF752F"
+  },
+  {
+    "type": "confluence",
+    "name": "Confluence",
+    "description": "Interact with Confluence",
+    "category": "tools",
+    "docsLink": "https://docs.sim.ai/tools/confluence",
+    "bgColor": "#E0E0E0"
+  },
+  {
+    "type": "discord",
+    "name": "Discord",
+    "description": "Interact with Discord",
+    "category": "tools",
+    "docsLink": "",
+    "bgColor": "#5865F2"
+  },
+  {
+    "type": "elevenlabs",
+    "name": "ElevenLabs",
+    "description": "Convert TTS using ElevenLabs",
+    "category": "tools",
+    "docsLink": "https://docs.sim.ai/tools/elevenlabs",
+    "bgColor": "#181C1E"
+  },
+  {
+    "type": "number",
+    "name": "evaluation_response",
+    "description": "Evaluate content",
+    "category": "tools",
+    "docsLink": "https://docs.sim.ai/blocks/evaluator",
+    "bgColor": "#4D5FFF"
+  },
+  {
+    "type": "exa",
+    "name": "Exa",
+    "description": "Search with Exa AI",
+    "category": "tools",
+    "docsLink": "https://docs.sim.ai/tools/exa",
+    "bgColor": "#1F40ED"
+  },
+  {
+    "type": "file",
+    "name": "File",
+    "description": "Read and parse multiple files",
+    "category": "tools",
+    "docsLink": "https://docs.sim.ai/tools/file",
+    "bgColor": "#40916C"
+  },
+  {
+    "type": "firecrawl",
+    "name": "Firecrawl",
+    "description": "Scrape or search the web",
+    "category": "tools",
+    "docsLink": "https://docs.sim.ai/tools/firecrawl",
+    "bgColor": "#181C1E"
+  },
+  {
+    "type": "function",
+    "name": "Function",
+    "description": "Run custom logic",
+    "category": "blocks",
+    "docsLink": "https://docs.sim.ai/blocks/function",
+    "bgColor": "#FF402F"
+  },
+  {
+    "type": "generic_webhook",
+    "name": "Webhook",
+    "description": "Receive webhooks from any service by configuring a custom webhook.",
+    "category": "triggers",
+    "docsLink": "",
+    "bgColor": "#10B981"
+  },
+  {
+    "type": "github",
+    "name": "GitHub",
+    "description": "Interact with GitHub or trigger workflows from GitHub events",
+    "category": "tools",
+    "docsLink": "https://docs.sim.ai/tools/github",
+    "bgColor": "#181C1E"
+  },
+  {
+    "type": "gmail",
+    "name": "Gmail",
+    "description": "Send Gmail or trigger workflows from Gmail events",
+    "category": "tools",
+    "docsLink": "https://docs.sim.ai/tools/gmail",
+    "bgColor": "#E0E0E0"
+  },
+  {
+    "type": "google_search",
+    "name": "Google Search",
+    "description": "Search the web",
+    "category": "tools",
+    "docsLink": "https://docs.sim.ai/tools/google_search",
+    "bgColor": "#E0E0E0"
+  },
+  {
+    "type": "google_calendar",
+    "name": "Google Calendar",
+    "description": "Manage Google Calendar events",
+    "category": "tools",
+    "docsLink": "https://docs.sim.ai/tools/google_calendar",
+    "bgColor": "#E0E0E0"
+  },
+  {
+    "type": "google_docs",
+    "name": "Google Docs",
+    "description": "Read, write, and create documents",
+    "category": "tools",
+    "docsLink": "https://docs.sim.ai/tools/google_docs",
+    "bgColor": "#E0E0E0"
+  },
+  {
+    "type": "google_drive",
+    "name": "Google Drive",
+    "description": "Create, upload, and list files",
+    "category": "tools",
+    "docsLink": "https://docs.sim.ai/tools/google_drive",
+    "bgColor": "#E0E0E0"
+  },
+  {
+    "type": "google_forms",
+    "name": "Google Forms",
+    "description": "Read responses from a Google Form",
+    "category": "tools",
+    "docsLink": "https://docs.sim.ai/tools/google_forms",
+    "bgColor": "#E0E0E0"
+  },
+  {
+    "type": "google_sheets",
+    "name": "Google Sheets",
+    "description": "Read, write, and update data",
+    "category": "tools",
+    "docsLink": "https://docs.sim.ai/tools/google_sheets",
+    "bgColor": "#E0E0E0"
+  },
+  {
+    "type": "google_vault",
+    "name": "Google Vault",
+    "description": "Search, export, and manage holds/exports for Vault matters",
+    "category": "tools",
+    "docsLink": "https://developers.google.com/vault",
+    "bgColor": "#E8F0FE"
+  },
+  {
+    "type": "guardrails",
+    "name": "Guardrails",
+    "description": "Validate content with guardrails",
+    "category": "blocks",
+    "docsLink": "https://docs.sim.ai/blocks/guardrails",
+    "bgColor": "#3D642D"
+  },
+  {
+    "type": "huggingface",
+    "name": "Hugging Face",
+    "description": "Use Hugging Face Inference API",
+    "category": "tools",
+    "docsLink": "https://docs.sim.ai/tools/huggingface",
+    "bgColor": "#0B0F19"
+  },
+  {
+    "type": "hunter",
+    "name": "Hunter io",
+    "description": "Find and verify professional email addresses",
+    "category": "tools",
+    "docsLink": "https://docs.sim.ai/tools/hunter",
+    "bgColor": "#E0E0E0"
+  },
+  {
+    "type": "image_generator",
+    "name": "Image Generator",
+    "description": "Generate images",
+    "category": "tools",
+    "docsLink": "https://docs.sim.ai/tools/image_generator",
+    "bgColor": "#4D5FFF"
+  },
+  {
+    "type": "index",
+    "name": "index",
+    "description": "",
+    "category": "blocks",
+    "docsLink": "",
+    "bgColor": "rgba(15,23,42,0.9)"
+  },
+  {
+    "type": "input_trigger",
+    "name": "Input Form",
+    "description": "Start workflow manually with a defined input schema",
+    "category": "triggers",
+    "docsLink": "",
+    "bgColor": "#3B82F6"
+  },
+  {
+    "type": "jina",
+    "name": "Jina",
+    "description": "Convert website content into text",
+    "category": "tools",
+    "docsLink": "https://docs.sim.ai/tools/jina",
+    "bgColor": "#333333"
+  },
+  {
+    "type": "jira",
+    "name": "Jira",
+    "description": "Interact with Jira",
+    "category": "tools",
+    "docsLink": "https://docs.sim.ai/tools/jira",
+    "bgColor": "#E0E0E0"
+  },
+  {
+    "type": "knowledge",
+    "name": "Knowledge",
+    "description": "Use vector search",
+    "category": "blocks",
+    "docsLink": "https://docs.sim.ai/blocks/knowledge",
+    "bgColor": "#00B0B0"
+  },
+  {
+    "type": "linear",
+    "name": "Linear",
+    "description": "Read and create issues in Linear",
+    "category": "tools",
+    "docsLink": "",
+    "bgColor": "#5E6AD2"
+  },
+  {
+    "type": "linkup",
+    "name": "Linkup",
+    "description": "Search the web with Linkup",
+    "category": "tools",
+    "docsLink": "https://docs.sim.ai/tools/linkup",
+    "bgColor": "#D6D3C7"
+  },
+  {
+    "type": "manual_trigger",
+    "name": "Manual",
+    "description": "Start workflow manually from the editor",
+    "category": "triggers",
+    "docsLink": "",
+    "bgColor": "#2563EB"
+  },
+  {
+    "type": "mcp",
+    "name": "MCP Tool",
+    "description": "Execute tools from Model Context Protocol (MCP) servers",
+    "category": "tools",
+    "docsLink": "https://docs.sim.ai/tools/mcp",
+    "bgColor": "#181C1E"
+  },
+  {
+    "type": "mem0",
+    "name": "Mem0",
+    "description": "Agent memory management",
+    "category": "tools",
+    "docsLink": "https://docs.sim.ai/tools/mem0",
+    "bgColor": "#181C1E"
+  },
+  {
+    "type": "memory",
+    "name": "Memory",
+    "description": "Add memory store",
+    "category": "blocks",
+    "docsLink": "https://docs.sim.ai/tools/memory",
+    "bgColor": "#F64F9E"
+  },
+  {
+    "type": "microsoft_excel",
+    "name": "Microsoft Excel",
+    "description": "Read, write, and update data",
+    "category": "tools",
+    "docsLink": "https://docs.sim.ai/tools/microsoft_excel",
+    "bgColor": "#E0E0E0"
+  },
+  {
+    "type": "microsoft_planner",
+    "name": "Microsoft Planner",
+    "description": "Read and create tasks in Microsoft Planner",
+    "category": "tools",
+    "docsLink": "https://docs.sim.ai/tools/microsoft_planner",
+    "bgColor": "#E0E0E0"
+  },
+  {
+    "type": "microsoft_teams",
+    "name": "Microsoft Teams",
+    "description": "Read, write, and create messages",
+    "category": "tools",
+    "docsLink": "https://docs.sim.ai/tools/microsoft_teams",
+    "bgColor": "#E0E0E0"
+  },
+  {
+    "type": "mistral_parse",
+    "name": "Mistral Parser",
+    "description": "Extract text from PDF documents",
+    "category": "tools",
+    "docsLink": "https://docs.sim.ai/tools/mistral_parse",
+    "bgColor": "#000000"
+  },
+  {
+    "type": "mongodb",
+    "name": "MongoDB",
+    "description": "Connect to MongoDB database",
+    "category": "tools",
+    "docsLink": "https://docs.sim.ai/tools/mongodb",
+    "bgColor": "#E0E0E0"
+  },
+  {
+    "type": "mysql",
+    "name": "MySQL",
+    "description": "Connect to MySQL database",
+    "category": "tools",
+    "docsLink": "https://docs.sim.ai/tools/mysql",
+    "bgColor": "#E0E0E0"
+  },
+  {
+    "type": "notion",
+    "name": "Notion",
+    "description": "Manage Notion pages",
+    "category": "tools",
+    "docsLink": "https://docs.sim.ai/tools/notion",
+    "bgColor": "#181C1E"
+  },
+  {
+    "type": "onedrive",
+    "name": "OneDrive",
+    "description": "Create, upload, and list files",
+    "category": "tools",
+    "docsLink": "https://docs.sim.ai/tools/onedrive",
+    "bgColor": "#E0E0E0"
+  },
+  {
+    "type": "openai",
+    "name": "Embeddings",
+    "description": "Generate Open AI embeddings",
+    "category": "tools",
+    "docsLink": "https://docs.sim.ai/tools/openai",
+    "bgColor": "#10a37f"
+  },
+  {
+    "type": "outlook",
+    "name": "Outlook",
+    "description": "Access Outlook",
+    "category": "tools",
+    "docsLink": "https://docs.sim.ai/tools/outlook",
+    "bgColor": "#E0E0E0"
+  },
+  {
+    "type": "parallel_ai",
+    "name": "Parallel AI",
+    "description": "Search with Parallel AI",
+    "category": "tools",
+    "docsLink": "https://docs.parallel.ai/search-api/search-quickstart",
+    "bgColor": "#E0E0E0"
+  },
+  {
+    "type": "perplexity",
+    "name": "Perplexity",
+    "description": "Use Perplexity AI chat models",
+    "category": "tools",
+    "docsLink": "https://docs.sim.ai/tools/perplexity",
+    "bgColor": "#20808D"
+  },
+  {
+    "type": "pinecone",
+    "name": "Pinecone",
+    "description": "Use Pinecone vector database",
+    "category": "tools",
+    "docsLink": "https://docs.sim.ai/tools/pinecone",
+    "bgColor": "#0D1117"
+  },
+  {
+    "type": "postgresql",
+    "name": "PostgreSQL",
+    "description": "Connect to PostgreSQL database",
+    "category": "tools",
+    "docsLink": "https://docs.sim.ai/tools/postgresql",
+    "bgColor": "#336791"
+  },
+  {
+    "type": "qdrant",
+    "name": "Qdrant",
+    "description": "Use Qdrant vector database",
+    "category": "tools",
+    "docsLink": "https://qdrant.tech/documentation/",
+    "bgColor": "#1A223F"
+  },
+  {
+    "type": "reddit",
+    "name": "Reddit",
+    "description": "Access Reddit data and content",
+    "category": "tools",
+    "docsLink": "https://docs.sim.ai/tools/reddit",
+    "bgColor": "#FF5700"
+  },
+  {
+    "type": "registry",
+    "name": "registry",
+    "description": "",
+    "category": "blocks",
+    "docsLink": "",
+    "bgColor": "rgba(15,23,42,0.9)"
+  },
+  {
+    "type": "resend",
+    "name": "Resend",
+    "description": "Send emails with Resend.",
+    "category": "tools",
+    "docsLink": "https://docs.sim.ai/tools/resend",
+    "bgColor": "#181C1E"
+  },
+  {
+    "type": "response",
+    "name": "Response",
+    "description": "Send structured API response",
+    "category": "blocks",
+    "docsLink": "https://docs.sim.ai/blocks/response",
+    "bgColor": "#2F55FF"
+  },
+  {
+    "type": "router",
+    "name": "Router",
+    "description": "Route workflow",
+    "category": "blocks",
+    "docsLink": "",
+    "bgColor": "#28C43F"
+  },
+  {
+    "type": "s3",
+    "name": "S3",
+    "description": "Upload, download, list, and manage S3 files",
+    "category": "tools",
+    "docsLink": "https://docs.sim.ai/tools/s3",
+    "bgColor": "#E0E0E0"
+  },
+  {
+    "type": "schedule",
+    "name": "Schedule",
+    "description": "Trigger workflow execution on a schedule",
+    "category": "triggers",
+    "docsLink": "",
+    "bgColor": "#6366F1"
+  },
+  {
+    "type": "serper",
+    "name": "Serper",
+    "description": "Search the web using Serper",
+    "category": "tools",
+    "docsLink": "https://docs.sim.ai/tools/serper",
+    "bgColor": "#2B3543"
+  },
+  {
+    "type": "sharepoint",
+    "name": "Sharepoint",
+    "description": "Work with pages and lists",
+    "category": "tools",
+    "docsLink": "https://docs.sim.ai/tools/sharepoint",
+    "bgColor": "#E0E0E0"
+  },
+  {
+    "type": "slack",
+    "name": "Slack",
+    "description": "Send messages to Slack or trigger workflows from Slack events",
+    "category": "tools",
+    "docsLink": "https://docs.sim.ai/tools/slack",
+    "bgColor": "#611f69"
+  },
+  {
+    "type": "sms",
+    "name": "SMS",
+    "description": "Send SMS messages using the internal SMS service",
+    "category": "tools",
+    "docsLink": "",
+    "bgColor": "#E0E0E0"
+  },
+  {
+    "type": "stagehand",
+    "name": "Stagehand Extract",
+    "description": "Extract data from websites",
+    "category": "tools",
+    "docsLink": "https://docs.sim.ai/tools/stagehand",
+    "bgColor": "#FFC83C"
+  },
+  {
+    "type": "stagehand_agent",
+    "name": "Stagehand Agent",
+    "description": "Autonomous web browsing agent",
+    "category": "tools",
+    "docsLink": "https://docs.sim.ai/tools/stagehand_agent",
+    "bgColor": "#FFC83C"
+  },
+  {
+    "type": "starter",
+    "name": "Starter",
+    "description": "Start workflow",
+    "category": "blocks",
+    "docsLink": "",
+    "bgColor": "#2FB3FF"
+  },
+  {
+    "type": "supabase",
+    "name": "Supabase",
+    "description": "Use Supabase database",
+    "category": "tools",
+    "docsLink": "https://docs.sim.ai/tools/supabase",
+    "bgColor": "#1C1C1C"
+  },
+  {
+    "type": "tavily",
+    "name": "Tavily",
+    "description": "Search and extract information",
+    "category": "tools",
+    "docsLink": "https://docs.sim.ai/tools/tavily",
+    "bgColor": "#0066FF"
+  },
+  {
+    "type": "telegram",
+    "name": "Telegram",
+    "description": "Interact with Telegram",
+    "category": "tools",
+    "docsLink": "https://docs.sim.ai/tools/telegram",
+    "bgColor": "#E0E0E0"
+  },
+  {
+    "type": "thinking",
+    "name": "Thinking",
+    "description": "Forces model to outline its thought process.",
+    "category": "tools",
+    "docsLink": "https://docs.sim.ai/tools/thinking",
+    "bgColor": "#181C1E"
+  },
+  {
+    "type": "translate",
+    "name": "Translate",
+    "description": "Translate text to any language",
+    "category": "tools",
+    "docsLink": "https://docs.sim.ai/tools/translate",
+    "bgColor": "#FF4B4B"
+  },
+  {
+    "type": "twilio_sms",
+    "name": "Twilio SMS",
+    "description": "Send SMS messages",
+    "category": "tools",
+    "docsLink": "",
+    "bgColor": "#F22F46"
+  },
+  {
+    "type": "typeform",
+    "name": "Typeform",
+    "description": "Interact with Typeform",
+    "category": "tools",
+    "docsLink": "https://docs.sim.ai/tools/typeform",
+    "bgColor": "#262627"
+  },
+  {
+    "type": "image",
+    "name": "image",
+    "description": "",
+    "category": "blocks",
+    "docsLink": "",
+    "bgColor": "rgba(15,23,42,0.9)"
+  },
+  {
+    "type": "string",
+    "name": "string",
+    "description": "...",
+    "category": "blocks",
+    "docsLink": "",
+    "bgColor": "rgba(15,23,42,0.9)"
+  },
+  {
+    "type": "variables",
+    "name": "Variables",
+    "description": "Set workflow-scoped variables",
+    "category": "blocks",
+    "docsLink": "https://docs.sim.ai/blocks/variables",
+    "bgColor": "#8B5CF6"
+  },
+  {
+    "type": "vision",
+    "name": "Vision",
+    "description": "Analyze images with vision models",
+    "category": "tools",
+    "docsLink": "https://docs.sim.ai/tools/vision",
+    "bgColor": "#4D5FFF"
+  },
+  {
+    "type": "wait",
+    "name": "Wait",
+    "description": "Pause workflow execution for a specified time delay",
+    "category": "blocks",
+    "docsLink": "https://docs.sim.ai/blocks/wait",
+    "bgColor": "#F59E0B"
+  },
+  {
+    "type": "wealthbox",
+    "name": "Wealthbox",
+    "description": "Interact with Wealthbox",
+    "category": "tools",
+    "docsLink": "https://docs.sim.ai/tools/wealthbox",
+    "bgColor": "#E0E0E0"
+  },
+  {
+    "type": "webflow",
+    "name": "Webflow",
+    "description": "Manage Webflow CMS collections",
+    "category": "tools",
+    "docsLink": "https://docs.sim.ai/tools/webflow",
+    "bgColor": "#E0E0E0"
+  },
+  {
+    "type": "webhook",
+    "name": "Webhook",
+    "description": "Trigger workflow execution from external webhooks",
+    "category": "triggers",
+    "docsLink": "",
+    "bgColor": "#10B981"
+  },
+  {
+    "type": "whatsapp",
+    "name": "WhatsApp",
+    "description": "Send WhatsApp messages",
+    "category": "tools",
+    "docsLink": "https://docs.sim.ai/tools/whatsapp",
+    "bgColor": "#25D366"
+  },
+  {
+    "type": "wikipedia",
+    "name": "Wikipedia",
+    "description": "Search and retrieve content from Wikipedia",
+    "category": "tools",
+    "docsLink": "https://docs.sim.ai/tools/wikipedia",
+    "bgColor": "#000000"
+  },
+  {
+    "type": "workflow",
+    "name": "Workflow",
+    "description": "This is a core workflow block. Execute another workflow as a block in your workflow. Enter the input variable to pass to the child workflow.",
+    "category": "blocks",
+    "docsLink": "",
+    "bgColor": "#705335"
+  },
+  {
+    "type": "workflow_input",
+    "name": "Workflow",
+    "description": "Execute another workflow and map variables to its Input Form Trigger schema.",
+    "category": "blocks",
+    "docsLink": "",
+    "bgColor": "#6366F1"
+  },
+  {
+    "type": "x",
+    "name": "X",
+    "description": "Interact with X",
+    "category": "tools",
+    "docsLink": "https://docs.sim.ai/tools/x",
+    "bgColor": "#000000"
+  },
+  {
+    "type": "youtube",
+    "name": "YouTube",
+    "description": "Interact with YouTube videos, channels, and playlists",
+    "category": "tools",
+    "docsLink": "https://docs.sim.ai/tools/youtube",
+    "bgColor": "#FF0000"
+  },
+  {
+    "type": "zep",
+    "name": "Zep",
+    "description": "Long-term memory for AI agents",
+    "category": "tools",
+    "docsLink": "https://docs.sim.ai/tools/zep",
+    "bgColor": "#E8E8E8"
+  }
+]

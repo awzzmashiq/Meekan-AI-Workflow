@@ -1,0 +1,54 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compilerOptions": {
+    "composite": true,
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "allowSyntheticDefaultImports": true,
+    "strict": true,
+    "outDir": "./.tsbuild/node",
+    "rootDir": ".",
+    "noEmit": true
+  },
+  "include": [
+    "electron/**/*.ts",
+    "electron/**/*.tsx",
+    "electron/**/*.cts",
+    "electron/**/*.mts",
+    "vite.config.ts",
+    "tsconfig.electron.json"
+  ],
+  "exclude": ["electron/**/*.test.ts", "electron/**/*.test.tsx"]
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

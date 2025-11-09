@@ -1,0 +1,31 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "module": "ESNext",
+    "moduleResolution": "node",
+    "allowJs": true,
+    "checkJs": false,
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+    "skipLibCheck": true,
+    "resolveJsonModule": true,
+    "types": ["node"],
+    "strict": false,
+    "noImplicitAny": false,
+    "isolatedModules": true,
+    "baseUrl": ".",
+    "noEmit": true
+  },
+  "include": ["electron/**/*.ts", "electron/**/*.tsx", "electron/**/*.js", "vite.config.ts"],
+  "exclude": ["node_modules", "**/*.test.ts", "**/*.test.tsx"]
+}
+
+
+
+
+
+
+
+
+
