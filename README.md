@@ -58,6 +58,8 @@ meekan-ai-desktop/
 │   ├── ui/            # React UI components
 │   │   ├── components/# UI components
 │   │   └── stores/    # Zustand stores
+│   ├── shared/        # Environment-agnostic modules mirrored from Sim (import via @shared/*)
+│   ├── desktop-shims/ # Desktop-specific adapters and browser-only facades
 │   └── services/      # Desktop services
 │       └── database.ts# SQLite wrapper
 ├── database/          # Database schema

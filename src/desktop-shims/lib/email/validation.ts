@@ -1,5 +1,5 @@
-export function quickValidateEmail(_email: string): boolean {
-  return true
+export function quickValidateEmail(_email: string): { isValid: boolean } {
+  return { isValid: true }
 }
 
 

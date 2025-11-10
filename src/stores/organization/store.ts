@@ -167,9 +167,9 @@ export const useOrganizationStore = create<OrganizationStore>()(
 
           // Find active team or enterprise subscription
           const teamSubscription = data?.find(
-            (sub) => sub.status === 'active' && sub.plan === 'team'
+            (sub: any) => sub.status === 'active' && sub.plan === 'team'
           )
-          const enterpriseSubscription = data?.find((sub) => checkEnterprisePlan(sub))
+          const enterpriseSubscription = data?.find((sub: any) => checkEnterprisePlan(sub))
           const activeSubscription = enterpriseSubscription || teamSubscription
 
           if (activeSubscription) {
@@ -711,7 +711,7 @@ export const useOrganizationStore = create<OrganizationStore>()(
           const userSubResponse = await client.subscription.list()
           let teamSubscription: Subscription | null =
             (userSubResponse.data?.find(
-              (sub) => (sub.plan === 'team' || sub.plan === 'enterprise') && sub.status === 'active'
+              (sub: any) => (sub.plan === 'team' || sub.plan === 'enterprise') && sub.status === 'active'
             ) as Subscription | undefined) || null
 
           // If no subscription found through client API but user has enterprise plan

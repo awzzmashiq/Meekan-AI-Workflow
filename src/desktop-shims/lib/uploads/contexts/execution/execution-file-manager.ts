@@ -13,7 +13,8 @@ export async function uploadExecutionFile(
   context: UploadContext,
   buffer: Buffer,
   fileName: string,
-  mimeType?: string
+  mimeType?: string,
+  _isAsync?: boolean
 ): Promise<UserFile> {
   const key = generateExecutionFileKey(context, fileName)
   const file: UserFile = {

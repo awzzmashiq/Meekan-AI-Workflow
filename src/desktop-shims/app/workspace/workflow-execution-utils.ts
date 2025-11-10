@@ -43,9 +43,13 @@ export async function executeWorkflowWithLogging(
 export async function persistExecutionLogs(): Promise<void> {}
 
 export async function executeWorkflowWithFullLogging(
-  context: WorkflowExecutionContext,
-  options: WorkflowExecutionOptions = {}
+  contextOrOptions?: WorkflowExecutionContext | WorkflowExecutionOptions,
+  maybeOptions: WorkflowExecutionOptions = {}
 ): Promise<ExecutionResult> {
+  const isContext =
+    contextOrOptions && typeof contextOrOptions === 'object' && 'activeWorkflowId' in contextOrOptions
+  const context = (isContext ? contextOrOptions : getWorkflowExecutionContext()) as WorkflowExecutionContext
+  const options = (isContext ? maybeOptions : (contextOrOptions as WorkflowExecutionOptions)) || {}
   return executeWorkflowWithLogging(context, options)
 }
 

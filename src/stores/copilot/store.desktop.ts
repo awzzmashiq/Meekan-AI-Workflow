@@ -2,55 +2,48 @@
 
 import { create } from 'zustand'
 import { devtools } from 'zustand/middleware'
+import {
+  type CopilotActions as FullCopilotActions,
+  type CopilotChat,
+  type CopilotMessage,
+  type CopilotState as FullCopilotState,
+} from '@/stores/copilot/types'
 import { createLogger } from '@/utils/logger'
 
 const logger = createLogger('CopilotStoreDesktop')
 
-interface CopilotChat {
-  id: string
-  title: string
-  updatedAt: string
+type DesktopCopilotState = Partial<FullCopilotState>
+type DesktopCopilotActions = Partial<FullCopilotActions> & {
+  setMessages?: (messages: CopilotMessage[]) => void
 }
 
-interface CopilotState {
-  chats: CopilotChat[]
-  isLoadingChats: boolean
-  isSendingMessage: boolean
-  currentChat: CopilotChat | null
-  error: string | null
-  workflowId: string | null
-}
+type DesktopCopilotStore = DesktopCopilotState & DesktopCopilotActions
 
-interface CopilotActions {
-  loadChats: (force?: boolean) => Promise<void>
-  selectChat: (chatId: string) => void
-  deleteChat: (chatId: string) => Promise<void>
-  clearError: () => void
-  setWorkflowId: (workflowId: string | null) => Promise<void>
-  createNewChat: () => void
-  validateCurrentChat: () => void
-  areChatsFresh: (_workflowId: string) => boolean
-}
+type PlanTodosInput = Parameters<NonNullable<FullCopilotActions['setPlanTodos']>>[0]
 
-const initialState: CopilotState = {
+const initialState: DesktopCopilotState = {
   chats: [],
   isLoadingChats: false,
   isSendingMessage: false,
   currentChat: null,
   error: null,
   workflowId: null,
+  messages: [],
+  planTodos: [],
+  showPlanTodos: false,
 }
 
-export const useCopilotStore = create<CopilotState & CopilotActions>()(
+export const useCopilotStore = create<DesktopCopilotStore>()(
   devtools((set, get) => ({
     ...initialState,
-    async loadChats() {
-      logger.info('Copilot chats requested (desktop shim) – returning empty list')
+    async loadChats(force?: boolean) {
+      logger.info('Copilot chats requested (desktop shim)', { force })
       set({ chats: [], isLoadingChats: false })
     },
-    selectChat(chatId: string) {
-      const chat = get().chats.find((c) => c.id === chatId) || null
-      set({ currentChat: chat })
+    async selectChat(chat: CopilotChat) {
+      const chats = (get().chats ?? []) as CopilotChat[]
+      const existing = chats.find((c) => c.id === chat.id) || chat
+      set({ currentChat: existing })
     },
     async deleteChat(chatId: string) {
       logger.warn('deleteChat is not implemented in desktop shim', { chatId })
@@ -61,23 +54,51 @@ export const useCopilotStore = create<CopilotState & CopilotActions>()(
     async setWorkflowId(workflowId: string | null) {
       set({ workflowId })
     },
-    createNewChat() {
+    async createNewChat() {
       const newChat: CopilotChat = {
         id: `local-chat-${Date.now()}`,
         title: 'New Chat',
-        updatedAt: new Date().toISOString(),
+        model: 'gpt-5-fast',
+        messages: [],
+        messageCount: 0,
+        previewYaml: null,
+        createdAt: new Date(),
+        updatedAt: new Date(),
       }
+      const existingChats = get().chats ?? []
       set({
-        chats: [newChat, ...get().chats],
+        chats: [newChat, ...existingChats],
         currentChat: newChat,
       })
+      return
     },
     validateCurrentChat() {
-      // No-op in desktop shim
+      logger.info('validateCurrentChat noop for desktop')
+      return true
     },
     areChatsFresh() {
       return false
     },
+    setMessages(messages: CopilotMessage[]) {
+      set({ messages })
+    },
+    setPlanTodos(todos: PlanTodosInput) {
+      set({ planTodos: todos, showPlanTodos: true })
+    },
+    updatePlanTodoStatus(id: string, status: 'executing' | 'completed') {
+      set((state: DesktopCopilotStore) => {
+        const currentTodos = (state.planTodos ?? []) as PlanTodosInput
+        const updated = currentTodos.map((todo: PlanTodosInput[number]) =>
+          todo.id === id ? { ...todo, completed: status === 'completed', executing: status === 'executing' } : todo
+        ) as PlanTodosInput
+        return { planTodos: updated }
+      })
+    },
+    closePlanTodos() {
+      set({ showPlanTodos: false })
+    },
   }))
 )
+
+export {}
 

@@ -32,6 +32,7 @@
       "@/providers": ["./src/providers"],
       "@/providers/*": ["./src/providers/*"],
       "@/stores": ["./src/stores/index.desktop.ts", "./src/stores"],
+      "@/stores/copilot/types": ["./src/stores/copilot/types.ts"],
       "@/stores/*": ["./src/stores/*"],
       "@/hooks/*": ["./src/hooks/*"],
       "@/lib": ["./src/desktop-shims/lib", "./src/lib"],
@@ -64,6 +65,14 @@
       "@/lib/email/utils": ["./src/desktop-shims/lib/email/utils.ts"],
       "@/lib/email/unsubscribe": ["./src/desktop-shims/lib/email/unsubscribe.ts"],
       "@/lib/email/validation": ["./src/desktop-shims/lib/email/validation.ts"],
+      "@/lib/copilot/tools/client/*": [
+        "./src/shared/copilot/tools/client/*",
+        "./src/lib/copilot/tools/client/*"
+      ],
+      "@/lib/copilot/tools/shared/*": [
+        "./src/shared/copilot/tools/shared/*",
+        "./src/lib/copilot/tools/shared/*"
+      ],
       "@/lib/logs/execution/trace-spans/trace-spans": [
         "./src/desktop-shims/lib/logs/execution/trace-spans/trace-spans.ts"
       ],

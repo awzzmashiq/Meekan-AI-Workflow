@@ -136,7 +136,8 @@ export function useWorkflowDiff(): UseWorkflowDiffReturn {
 
       // Get current copilot chat ID (if available)
       const { useCopilotStore } = await import('@/stores/copilot/store')
-      const { currentChat, messages } = useCopilotStore.getState()
+      const { currentChat, messages: storeMessages } = useCopilotStore.getState()
+      const messages = storeMessages ?? []
 
       if (!currentChat?.id) {
         logger.warn('No active copilot chat for checkpoint creation')
@@ -147,7 +148,7 @@ export function useWorkflowDiff(): UseWorkflowDiffReturn {
       const lastUserMessage = messages
         .slice()
         .reverse()
-        .find((msg) => msg.role === 'user')
+        .find((msg: any) => msg.role === 'user')
 
       const response = await fetch('/api/copilot/checkpoints', {
         method: 'POST',

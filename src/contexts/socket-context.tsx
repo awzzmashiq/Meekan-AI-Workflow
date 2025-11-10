@@ -22,7 +22,7 @@ interface User {
   email?: string
 }
 
-interface PresenceUser {
+export interface PresenceUser {
   socketId: string
   userId: string
   userName: string

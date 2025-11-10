@@ -6,6 +6,7 @@ import { getBlockOutputs } from '@/lib/workflows/block-outputs'
 import { getBlock } from '@/blocks'
 import { resolveOutputType } from '@/blocks/utils'
 import { useSocket } from '@/contexts/socket-context'
+import type { PresenceUser } from '@/contexts/socket-context'
 import { useUndoRedo } from '@/hooks/use-undo-redo'
 import { registerEmitFunctions, useOperationQueue } from '@/stores/operation-queue/store'
 import { useVariablesStore } from '@/stores/panel/variables/store'
@@ -1564,3 +1565,5 @@ export function useCollaborativeWorkflow() {
     clearUndoRedo: undoRedo.clearStacks,
   }
 }
+
+export type { PresenceUser }

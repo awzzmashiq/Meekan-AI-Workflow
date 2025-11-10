@@ -45,12 +45,12 @@
 - Need to create utility replacements for Sim.ai-specific code
 - Priority files identified in `EXTRACTION_NOTES.md`
 
-### Shared Module Migration (2025-11-09)
+### Shared Module Migration (2025-11-10)
 - Created `src/shared/` scaffold and added `@shared/*` path alias.
 - Mirrored Sim workflow helpers (autolayout, diff, training, references, validation, triggers, block outputs) into `src/shared/workflows/**` and rewired renderer imports.
-- Baseline `npm run type-check` still reports >150 errors, now concentrated in execution, billing, permissions, and logs modules that remain to be migrated or shimmed.
-- Next phases will move execution utilities and Copilot client stack into shared modules, then backfill desktop adapters.
-- Reference plan: see `desktop-2c3a8f.plan.md` for detailed phase breakdown.
+- Ported Sim execution utilities (`lib/execution/**`) and URL helper (`lib/urls/utils.ts`) into `src/shared/execution/**` and `src/shared/urls/utils.ts`, replacing desktop shims with shared exports.
+- Shared Copilot client stack artifacts: copied Sim client tool definitions, schemas, store constants/types/tools into `src/shared/copilot/**`, and updated desktop renderer/stores to import from the shared modules.
+- Renderer `npm run type-check` now passes cleanly; remaining work will focus on migrating server-only/copilot persistence pieces and removing legacy shims as part of Phase 4.
 
 ## 📋 Next Steps
 

@@ -1,7 +1,7 @@
 import type { RedditHotPostsResponse, RedditPost } from '@/tools/reddit/types'
 import type { ToolConfig } from '@/tools/types'
 
-interface HotPostsParams {
+export interface HotPostsParams {
   subreddit: string
   limit?: number
   accessToken: string

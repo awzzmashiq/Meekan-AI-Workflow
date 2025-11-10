@@ -5,3 +5,4 @@ import { hotPostsTool } from '@/tools/reddit/hot_posts'
 export const redditHotPostsTool = hotPostsTool
 export const redditGetPostsTool = getPostsTool
 export const redditGetCommentsTool = getCommentsTool
+export type { HotPostsParams } from '@/tools/reddit/hot_posts'
